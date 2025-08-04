@@ -1,0 +1,19 @@
+Adjuntamos una carpeta con el proyecto. Esta contiene:
+
+	-Los ficheros modificados y los .c y .h creados por nosotros, cuyos cambios estan delimitados por /***********/.
+	Con solo buscar eso ya encontrará directamente los cambios.
+
+	-Los .c para las pruebas, distribuídos en tres carpetas ya que usamos duraciones diferentes entre pruebas
+	para poder comprobar que se bloquean los procesos que superan cierta duración:
+
+		* pruebas_34 contiene los .c para las pruebas 3 y 4
+		* pruebas_9 contiene los .c para la prueba 9
+		* pruebas_12567810 contien los .c para las pruebas restantes
+
+
+Miembros del grupo:
+	
+	Adrián Lugilde López
+	Marcos Lago Ramilo
+	Mónica Rodríguez Pérez
+	Jaime González González
